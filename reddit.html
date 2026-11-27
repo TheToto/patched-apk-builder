@@ -19,7 +19,7 @@
         <div class="info-grid">
             <div class="info-item">
                 <span class="info-label">Version</span>
-                <span class="info-value">v2026.40.0 (p2.3.0)</span>
+                <span class="info-value">v2026.40.0 (p2.4.0)</span>
             </div>
             <div class="info-item">
                 <span class="info-label">Patch Source</span>
@@ -42,11 +42,11 @@
                 <span class="card-badge apk-badge">📱 Standalone APK (Non-Root)</span>
             </div>
             <div class="filename-raw">
-                File: <code>reddit-morphe-v2026.40.0-p2.3.0-all.apk</code>
+                File: <code>reddit-morphe-v2026.40.0-p2.4.0-all.apk</code>
             </div>
             <div class="actions-group">
                 <div class="action-row">
-                    <a href="https://apk.thetoto.fr/releases/download/120/reddit-morphe-v2026.40.0-p2.3.0-all.apk" class="btn btn-download">Download APK</a>
+                    <a href="https://apk.thetoto.fr/releases/download/122/reddit-morphe-v2026.40.0-p2.4.0-all.apk" class="btn btn-download">Download APK</a>
                     <button class="btn-qr" onclick="document.getElementById('qr-modal-apk').classList.add('active')" title="Show APK QR Code">
                         <span>QR</span>
                     </button>
@@ -68,11 +68,11 @@
                 <span class="card-badge module-badge">⚡ Magisk / KernelSU / APatch Module (Root)</span>
             </div>
             <div class="filename-raw">
-                File: <code>reddit-morphe-module-v2026.40.0-p2.3.0-all.zip</code>
+                File: <code>reddit-morphe-module-v2026.40.0-p2.4.0-all.zip</code>
             </div>
             <div class="actions-group">
                 <div class="action-row">
-                    <a href="https://apk.thetoto.fr/releases/download/120/reddit-morphe-module-v2026.40.0-p2.3.0-all.zip" class="btn btn-download-module">Download Module (.zip)</a>
+                    <a href="https://apk.thetoto.fr/releases/download/122/reddit-morphe-module-v2026.40.0-p2.4.0-all.zip" class="btn btn-download-module">Download Module (.zip)</a>
                     <button class="btn-qr" onclick="document.getElementById('qr-modal-module').classList.add('active')" title="Show Module QR Code">
                         <span>QR</span>
                     </button>
@@ -86,8 +86,15 @@
 
         
         <div class="patches-section">
-            <h3 class="patches-title">⚙️ Applied Patches (30/37)</h3>
+            <h3 class="patches-title">⚙️ Applied Patches (67/74)</h3>
             <div class="patches-list">
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Always show Hide</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to always show Hide in the menu of feed posts, also when Reddit replaces it with recommendation options. This patch works with Reddit 2026.40.0 and newer.</div>
+                </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
                         <span class="patch-name">App icon</span>
@@ -97,10 +104,31 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">AutoModerator comments</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to collapse or hide comments from u/AutoModerator.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Collapse all comments</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to show a button next to the comment count of a post that collapses or expands all comments. This patch works with Reddit 2026.40.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Colorize comment indent lines</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to give each reply level in a comment thread its own line color.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Copy text</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
-                    <div class="patch-desc">Adds an option to make post and comment text selectable and copyable. Disables collapsing comments. This patch works with Reddit 2026.24.0 and newer.</div>
+                    <div class="patch-desc">Adds an option to make post and comment text selectable and copyable. This patch works with Reddit 2026.24.0 and newer.</div>
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
@@ -114,14 +142,42 @@
                         <span class="patch-name">Customize post layout</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
-                    <div class="patch-desc">Adds options to show the view count of posts, to move the vote and comment buttons of posts to the right side, and to swap the vote and comment buttons. Moving and swapping the buttons works with Reddit 2026.39.0 and newer.</div>
+                    <div class="patch-desc">Adds options to show or hide the view count of posts, to move the vote and comment buttons of posts to the right side, and to swap the vote and comment buttons. Moving and swapping the buttons works with Reddit 2026.39.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Disable bottom bar auto-hide</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to keep the bottom navigation bar visible while scrolling.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Disable home feed auto-refresh</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to stop the home feed from reloading and jumping to the top when you return to the app.</div>
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
                         <span class="patch-name">Disable modern home</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
-                    <div class="patch-desc">Adds an option to disable the modern home UI. This patch works with Reddit 2026.24.0 and earlier.</div>
+                    <div class="patch-desc">Adds an option to disable the modern home UI. This patch works with Reddit 2026.24.0 and earlier, and 2026.40.0 and later.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Disable post detail swipe</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to stop swiping sideways in a post from opening the next or previous post.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Disable refresh on back to exit</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to exit the app with back on the home feed without first scrolling to the top and reloading. This patch works with Reddit 2026.24.0 and newer.</div>
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
@@ -132,6 +188,13 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Download all from gallery</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to download every item of a gallery post with the Download button of the share sheet. This patch works with Reddit 2026.44.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Download location</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
@@ -139,10 +202,31 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Enable debugging</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds options for exporting Morphe logs and for blocking or forcing Reddit experiments.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Feed auto-scroll</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to slowly scroll the feed on screen automatically.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Feed media max height</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
                     <div class="patch-desc">Adds an option to change the maximum height of images, videos and galleries in the feed.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Flair filters</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide feed posts with a flair of a community.</div>
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
@@ -160,10 +244,31 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Full-screen reply</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to write replies in the older full-screen editor, which shows the comment you are replying to. This patch works with Reddit 2026.24.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Glass navigation bar</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to show the bottom navigation bar, or the side rail on tablets, as a floating translucent capsule. This patch works with Reddit 2026.24.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Hide ads</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
                     <div class="patch-desc">Adds options to hide ads.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Hide Answers preview</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide the Reddit Answers preview at the top of search results.</div>
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
@@ -174,10 +279,45 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Hide comment flairs and badges</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds options to hide user flairs and community badges next to the authors of comments.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Hide communities shelf</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
                     <div class="patch-desc">Adds an option to hide the related or suggested communities shelf in subreddits.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Hide community highlights</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide the Community highlights section at the top of subreddits.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Hide community menu badge</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide the red dot on the community menu button.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Hide home tabs</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds options to hide the For You, Following and Popular tabs of the home feed. This patch works with Reddit 2026.40.0 and later.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Hide interactive posts</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide game and other interactive app posts from the home feed and other recommended feeds.</div>
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
@@ -195,6 +335,27 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Hide People also search for section</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide the 'People also search for' section from search results.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Hide post buttons</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds options to hide the buttons of posts in the feeds, the post detail screen and the media viewer, such as the Join, vote, comment, award, repost and share buttons. Hiding the buttons below posts works with Reddit 2026.24.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Hide Related Posts section</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide the 'Related Posts' section below the comments of a post.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Hide sidebar components</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
@@ -209,6 +370,13 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Hide Videos for you shelf</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide the 'Videos for you' shelf in the home feed. This patch works with Reddit 2026.40.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">High quality avatars</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
@@ -216,10 +384,31 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Home feed tabs</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds options to show the For You, Following and Popular tabs on the home feed, and to switch them by swiping or only by tapping. This patch works with Reddit 2026.43.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Keep feed position</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
                     <div class="patch-desc">Adds an option to keep the feed at the same position after closing a post, image or video, instead of moving the opened post to the top of the screen.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Keep media viewer in subreddit</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to show only posts from the same subreddit when swiping through the full screen media viewer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Keyword filters</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to hide feed posts with a title or text that matches a regular expression.</div>
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
@@ -251,6 +440,27 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Open system share sheet</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to always open the system share sheet instead of the in-app share sheet. This patch works with Reddit 2026.24.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Post side panel</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to open posts in a panel next to the feed on wide tablet screens.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Private browsing mode</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to choose whether private browsing uses Anonymous Browsing or Incognito. This patch works with Reddit 2026.43.0 to 2026.47.0.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Redgifs audio</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
@@ -279,6 +489,34 @@
                 </div>
                 <div class="patch-card applied">
                     <div class="patch-header">
+                        <span class="patch-name">Search hidden profiles</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to make the profile search find the posts of profiles that hide their posts or comments.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">See-through status bar</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to let the home feed scroll up under the status bar and fade into it. This patch works with Reddit 2026.43.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Settings in sidebar</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to show the Morphe settings at the top of the sidebar.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Share post content</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to share the image, video or text of a post instead of its link when using app shortcuts or "Share via…" in the share sheet.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
                         <span class="patch-name">Show flairs in home feed</span>
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
@@ -297,6 +535,27 @@
                         <span class="patch-status status-applied">Enabled</span>
                     </div>
                     <div class="patch-desc">Skips the forced startup login screen using Reddit's native guest browsing mode.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Swipe up for comments</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to open the comments by swiping up in the media viewer, and to swipe sideways for the next post. This patch works with Reddit 2026.24.0 and newer.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Tablet grid feed</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to show feeds as a grid with 2 or 3 columns on tablets.</div>
+                </div>
+                <div class="patch-card applied">
+                    <div class="patch-header">
+                        <span class="patch-name">Video playback speed</span>
+                        <span class="patch-status status-applied">Enabled</span>
+                    </div>
+                    <div class="patch-desc">Adds an option to show Reddit's playback speed controls in the full-screen video player. This patch works with Reddit 2026.40.0 and newer.</div>
                 </div>
                 <div class="patch-card disabled">
                     <div class="patch-header">
@@ -360,7 +619,7 @@
         <div class="modal-content">
             <button class="modal-close" onclick="document.getElementById('qr-modal-apk').classList.remove('active')">&times;</button>
             <p style="margin: 0 0 1.5rem 0; font-weight: 600; font-size: 1.1rem; color: var(--text-primary);">Scan to Download APK</p>
-            <img src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&margin=1&data=https%3A%2F%2Fapk.thetoto.fr%2Freleases%2Fdownload%2F120%2Freddit-morphe-v2026.40.0-p2.3.0-all.apk" alt="APK QR Code" style="background: white; padding: 0.5rem; border-radius: 12px; width: 280px; height: 280px;">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&margin=1&data=https%3A%2F%2Fapk.thetoto.fr%2Freleases%2Fdownload%2F122%2Freddit-morphe-v2026.40.0-p2.4.0-all.apk" alt="APK QR Code" style="background: white; padding: 0.5rem; border-radius: 12px; width: 280px; height: 280px;">
         </div>
     </div>
 
@@ -377,7 +636,7 @@
         <div class="modal-content">
             <button class="modal-close" onclick="document.getElementById('qr-modal-module').classList.remove('active')">&times;</button>
             <p style="margin: 0 0 1.5rem 0; font-weight: 600; font-size: 1.1rem; color: var(--text-primary);">Scan to Download Magisk/KernelSU Module (.zip)</p>
-            <img src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&margin=1&data=https%3A%2F%2Fapk.thetoto.fr%2Freleases%2Fdownload%2F120%2Freddit-morphe-module-v2026.40.0-p2.3.0-all.zip" alt="Module QR Code" style="background: white; padding: 0.5rem; border-radius: 12px; width: 280px; height: 280px;">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=280x280&margin=1&data=https%3A%2F%2Fapk.thetoto.fr%2Freleases%2Fdownload%2F122%2Freddit-morphe-module-v2026.40.0-p2.4.0-all.zip" alt="Module QR Code" style="background: white; padding: 0.5rem; border-radius: 12px; width: 280px; height: 280px;">
         </div>
     </div>
 
