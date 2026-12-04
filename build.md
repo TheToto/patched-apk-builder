@@ -8,9 +8,9 @@ gboard: 18.5.4.993608717-release-arm64-v8a
 niagaralauncher: 1.16.31  
 youtube-experimental: 21.47.483  
 reddit: 2026.40.0  
-music: 9.30.53  
-music: 9.30.53  
-youtube: 21.30.216  
+music: 9.35.54  
+music: 9.35.54  
+youtube: 21.35.448  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
@@ -20,4 +20,4 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 Patches: 28-1.27  
 Patches: v1.47.0  
 Patches: v4.7.0  
-Patches: v2.4.0  
+Patches: v2.5.0  

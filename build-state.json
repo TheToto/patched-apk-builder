@@ -87,70 +87,70 @@
     },
     "youtube-experimental:all": {
       "version": "21.47.483",
-      "patchesTag": "v2.4.0",
+      "patchesTag": "v2.5.0",
       "cliTag": "v2.6.3",
-      "fingerprint": "c1352d46e9231a33d682b53883fa9994c1ed2e08c2ddc96e23cdce5fb2fa104c",
+      "fingerprint": "af7d0313e1d0b0f3a1d12de30f9f2599774d628bf13c8bf0cb686b2df4cc047b",
       "buildMode": "both",
       "artifacts": {
-        "apk": "youtube-experimental-morphe-v21.47.483-p2.4.0-all.apk",
-        "module": "youtube-experimental-morphe-module-v21.47.483-p2.4.0-all.zip"
+        "apk": "youtube-experimental-morphe-v21.47.483-p2.5.0-all.apk",
+        "module": "youtube-experimental-morphe-module-v21.47.483-p2.5.0-all.zip"
       },
       "arch": "all",
-      "updatedAt": "2026-12-03T17:46:31.468Z"
+      "updatedAt": "2026-12-04T23:00:42.549Z"
     },
     "reddit:all": {
       "version": "2026.40.0",
-      "patchesTag": "v2.4.0",
+      "patchesTag": "v2.5.0",
       "cliTag": "v2.6.3",
-      "fingerprint": "c2b1f05af455616a376c2a1402bf5e568996f56b810aa0eaae3525f6f3ee9653",
+      "fingerprint": "7a7cf530007309d2a4f725334edee2c8f50963d013078128eaba903dbdf77c37",
       "buildMode": "both",
       "artifacts": {
-        "apk": "reddit-morphe-v2026.40.0-p2.4.0-all.apk",
-        "module": "reddit-morphe-module-v2026.40.0-p2.4.0-all.zip"
+        "apk": "reddit-morphe-v2026.40.0-p2.5.0-all.apk",
+        "module": "reddit-morphe-module-v2026.40.0-p2.5.0-all.zip"
       },
       "arch": "all",
-      "updatedAt": "2026-12-03T17:46:06.000Z"
+      "updatedAt": "2026-12-04T22:59:29.392Z"
     },
     "music:arm-v7a": {
-      "version": "9.30.53",
-      "patchesTag": "v2.4.0",
+      "version": "9.35.54",
+      "patchesTag": "v2.5.0",
       "cliTag": "v2.6.3",
-      "fingerprint": "0256eb061a273fbfcdf58e764451190faa39495ac3860ab56bbea62633207c1d",
+      "fingerprint": "f27755dbbcea64ce2e7864aa137e7dd9828ad2baeea01c2c4f128bed868684a6",
       "buildMode": "both",
       "artifacts": {
-        "apk": "music-morphe-v9.30.53-p2.4.0-arm-v7a.apk",
-        "module": "music-morphe-module-v9.30.53-p2.4.0-arm-v7a.zip"
+        "apk": "music-morphe-v9.35.54-p2.5.0-arm-v7a.apk",
+        "module": "music-morphe-module-v9.35.54-p2.5.0-arm-v7a.zip"
       },
       "arch": "arm-v7a",
-      "updatedAt": "2026-12-03T17:45:52.285Z"
+      "updatedAt": "2026-12-04T23:00:19.985Z"
     },
     "music:arm64-v8a": {
-      "version": "9.30.53",
-      "patchesTag": "v2.4.0",
+      "version": "9.35.54",
+      "patchesTag": "v2.5.0",
       "cliTag": "v2.6.3",
-      "fingerprint": "bba6c6c6dce837fd87c33343a4579fa472f28ef06b4d88accf9342839376c4c4",
+      "fingerprint": "22068ad0fa3f411014b1bd6a45ca219b8bae8acba5e63f898aac7840d02d62fa",
       "buildMode": "both",
       "artifacts": {
-        "apk": "music-morphe-v9.30.53-p2.4.0-arm64-v8a.apk",
-        "module": "music-morphe-module-v9.30.53-p2.4.0-arm64-v8a.zip"
+        "apk": "music-morphe-v9.35.54-p2.5.0-arm64-v8a.apk",
+        "module": "music-morphe-module-v9.35.54-p2.5.0-arm64-v8a.zip"
       },
       "arch": "arm64-v8a",
-      "updatedAt": "2026-12-03T17:45:56.773Z"
+      "updatedAt": "2026-12-04T23:00:23.311Z"
     },
     "youtube:all": {
-      "version": "21.30.216",
-      "patchesTag": "v2.4.0",
+      "version": "21.35.448",
+      "patchesTag": "v2.5.0",
       "cliTag": "v2.6.3",
-      "fingerprint": "0eb70fcb87b8a61a33bb481f1b4f84ed542dd984550a3b4084f47893216b823b",
+      "fingerprint": "0feffd0bc370d1ff24f273a0ac15704e9a851e36613a0b7d9193add9d10d0c12",
       "buildMode": "both",
       "artifacts": {
-        "apk": "youtube-morphe-v21.30.216-p2.4.0-all.apk",
-        "module": "youtube-morphe-module-v21.30.216-p2.4.0-all.zip"
+        "apk": "youtube-morphe-v21.35.448-p2.5.0-all.apk",
+        "module": "youtube-morphe-module-v21.35.448-p2.5.0-all.zip"
       },
       "arch": "all",
-      "updatedAt": "2026-12-03T17:46:24.066Z"
+      "updatedAt": "2026-12-04T23:03:17.870Z"
     }
   },
-  "lastVersionCode": 125,
+  "lastVersionCode": 126,
   "updatedAt": "2026-10-07T11:53:20.103Z"
 }
