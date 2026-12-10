@@ -4,7 +4,7 @@ youtube: 21.16.256
 youtube-experimental: 21.38.123  
 facebook: latest  
 protonvpn: 5.20.57.0  
-gboard: 18.5.4.993608717-release-arm64-v8a  
+gboard: 18.8.3.1022711984-release-arm64-v8a  
 niagaralauncher: 1.16.31  
 youtube-experimental: 21.47.483  
 reddit: 2026.40.0  
@@ -19,5 +19,5 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 Patches: 28-1.27  
 Patches: v1.47.0  
-Patches: v4.7.0  
+Patches: v5.0.0  
 Patches: v2.5.0  
