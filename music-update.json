@@ -1,6 +1,6 @@
 {
-  "version": "v9.35.54 (p2.5.0)",
-  "versionCode": 129,
-  "zipUrl": "https://apk.thetoto.fr/releases/download/129/music-morphe-module-v9.35.54-p2.5.0-arm-v7a.zip",
+  "version": "v9.35.54 (p2.6.0)",
+  "versionCode": 131,
+  "zipUrl": "https://apk.thetoto.fr/releases/download/131/music-morphe-module-v9.35.54-p2.6.0-arm-v7a.zip",
   "changelog": "https://raw.githubusercontent.com/TheToto/patched-apk-builder/update/build.md"
 }
