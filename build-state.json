@@ -38,16 +38,16 @@
     },
     "facebook:arm64-v8a": {
       "version": "latest",
-      "patchesTag": "28-1.27",
+      "patchesTag": "29-1.28",
       "cliTag": "lspatch",
-      "fingerprint": "756cc9f71f5e96160018faba7ba1583fc858b9c0dd388435ebe5abe7fed00718",
+      "fingerprint": "0bdd7cf89d435523b53bce6eb611f02a612023394156ea8a248cc0dab6da979e",
       "buildMode": "both",
       "artifacts": {
         "apk": "facebook-fbar-vlatest-lsp-arm64-v8a.apk",
         "module": "facebook-fbar-module-vlatest-lsp-arm64-v8a.zip"
       },
       "arch": "arm64-v8a",
-      "updatedAt": "2026-11-19T22:53:21.018Z"
+      "updatedAt": "2026-12-22T21:14:45.914Z"
     },
     "protonvpn:arm64-v8a": {
       "version": "5.20.57.0",
@@ -63,15 +63,15 @@
     },
     "gboard:arm64-v8a": {
       "version": "18.8.3.1022711984-release-arm64-v8a",
-      "patchesTag": "v5.1.0",
+      "patchesTag": "v5.1.1",
       "cliTag": "v2.8.0",
-      "fingerprint": "61592be9b2d7fdf7359cab85f39cb309408666bb14e459ebaffb4c7dfb9ddc98",
+      "fingerprint": "76ab05e4015fc3d3477d613ac97cbe6ec0c4067467bd1047ffb23b2211343a8a",
       "buildMode": "apk",
       "artifacts": {
-        "apk": "gboard-jasonwu1994-v18.8.3.1022711984-p5.1.0-arm64-v8a.apk"
+        "apk": "gboard-jasonwu1994-v18.8.3.1022711984-p5.1.1-arm64-v8a.apk"
       },
       "arch": "arm64-v8a",
-      "updatedAt": "2026-12-20T19:46:20.611Z"
+      "updatedAt": "2026-12-22T21:14:54.581Z"
     },
     "niagaralauncher:arm64-v8a": {
       "version": "1.16.31",
@@ -86,71 +86,71 @@
       "updatedAt": "2026-11-04T21:41:20.362Z"
     },
     "youtube-experimental:all": {
-      "version": "21.49.128",
-      "patchesTag": "v2.6.0",
+      "version": "21.50.524",
+      "patchesTag": "v2.7.0",
       "cliTag": "v2.8.0",
-      "fingerprint": "98eefbdf96120d42b55da9e0b2b8d822372cc170a353bec26ac71fe337b34c9c",
+      "fingerprint": "4236af9791a4ec593ba84b885217bc9b846350cf1064912c505d1218a9f1fb16",
       "buildMode": "both",
       "artifacts": {
-        "apk": "youtube-experimental-morphe-v21.49.128-p2.6.0-all.apk",
-        "module": "youtube-experimental-morphe-module-v21.49.128-p2.6.0-all.zip"
+        "apk": "youtube-experimental-morphe-v21.50.524-p2.7.0-all.apk",
+        "module": "youtube-experimental-morphe-module-v21.50.524-p2.7.0-all.zip"
       },
       "arch": "all",
-      "updatedAt": "2026-12-20T19:47:27.455Z"
+      "updatedAt": "2026-12-22T21:17:51.203Z"
     },
     "reddit:all": {
       "version": "2026.40.0",
-      "patchesTag": "v2.6.0",
+      "patchesTag": "v2.7.0",
       "cliTag": "v2.8.0",
-      "fingerprint": "cbdc7325feb740ae0ad09ceaaf89692c1ba9aba91bac3fcff0ea98b13c13449b",
+      "fingerprint": "b1f7075c65c2939ae78235c775ac090552e700073f76db394d53ba3c2028685f",
       "buildMode": "both",
       "artifacts": {
-        "apk": "reddit-morphe-v2026.40.0-p2.6.0-all.apk",
-        "module": "reddit-morphe-module-v2026.40.0-p2.6.0-all.zip"
+        "apk": "reddit-morphe-v2026.40.0-p2.7.0-all.apk",
+        "module": "reddit-morphe-module-v2026.40.0-p2.7.0-all.zip"
       },
       "arch": "all",
-      "updatedAt": "2026-12-20T19:56:00.159Z"
+      "updatedAt": "2026-12-22T21:16:24.571Z"
     },
     "music:arm-v7a": {
       "version": "9.35.54",
-      "patchesTag": "v2.6.0",
+      "patchesTag": "v2.7.0",
       "cliTag": "v2.8.0",
-      "fingerprint": "0951983dc701bfe79dbca637e943383e0a4e63899c4aac7f3c115f4d3f29b4d0",
+      "fingerprint": "2fbb6d75e07ecc42784ba3073fa896d76e900c9e3a57f2f9501b09b2b1fb41a8",
       "buildMode": "both",
       "artifacts": {
-        "apk": "music-morphe-v9.35.54-p2.6.0-arm-v7a.apk",
-        "module": "music-morphe-module-v9.35.54-p2.6.0-arm-v7a.zip"
+        "apk": "music-morphe-v9.35.54-p2.7.0-arm-v7a.apk",
+        "module": "music-morphe-module-v9.35.54-p2.7.0-arm-v7a.zip"
       },
       "arch": "arm-v7a",
-      "updatedAt": "2026-12-20T19:46:32.910Z"
+      "updatedAt": "2026-12-22T21:15:21.309Z"
     },
     "music:arm64-v8a": {
       "version": "9.35.54",
-      "patchesTag": "v2.6.0",
+      "patchesTag": "v2.7.0",
       "cliTag": "v2.8.0",
-      "fingerprint": "bcd4e8628b312652d4531dde8278fef684dd847ab1f5487e5d2f59dd8cc227dc",
+      "fingerprint": "74ce43734f6c602c2b3c8f378c11d95bdc7946ecca19618101845361189b4662",
       "buildMode": "both",
       "artifacts": {
-        "apk": "music-morphe-v9.35.54-p2.6.0-arm64-v8a.apk",
-        "module": "music-morphe-module-v9.35.54-p2.6.0-arm64-v8a.zip"
+        "apk": "music-morphe-v9.35.54-p2.7.0-arm64-v8a.apk",
+        "module": "music-morphe-module-v9.35.54-p2.7.0-arm64-v8a.zip"
       },
       "arch": "arm64-v8a",
-      "updatedAt": "2026-12-20T19:45:59.537Z"
+      "updatedAt": "2026-12-22T21:15:28.600Z"
     },
     "youtube:all": {
       "version": "21.35.448",
-      "patchesTag": "v2.6.0",
+      "patchesTag": "v2.7.0",
       "cliTag": "v2.8.0",
-      "fingerprint": "a304a4582e3aa3cd4a4206dbaa66661befdca7c5528b1f6e268a2f4888fce908",
+      "fingerprint": "74e80c79f9bef3678c2e879a28545f5163b0d17d5a5201af385efd94cf710142",
       "buildMode": "both",
       "artifacts": {
-        "apk": "youtube-morphe-v21.35.448-p2.6.0-all.apk",
-        "module": "youtube-morphe-module-v21.35.448-p2.6.0-all.zip"
+        "apk": "youtube-morphe-v21.35.448-p2.7.0-all.apk",
+        "module": "youtube-morphe-module-v21.35.448-p2.7.0-all.zip"
       },
       "arch": "all",
-      "updatedAt": "2026-12-20T19:48:19.805Z"
+      "updatedAt": "2026-12-22T21:17:33.660Z"
     }
   },
-  "lastVersionCode": 132,
+  "lastVersionCode": 133,
   "updatedAt": "2026-10-07T11:53:20.103Z"
 }
