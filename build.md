@@ -17,7 +17,7 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 [revanced-magisk-module](https://github.com/TheToto/patched-apk-builder)  
 
-Patches: 29-1.28  
+Patches: 30-1.29  
 Patches: v1.47.0  
 Patches: v5.3.0  
 Patches: v2.8.0  
