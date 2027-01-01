@@ -19,5 +19,5 @@ Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and
 
 Patches: 30-1.29  
 Patches: v1.47.0  
-Patches: v5.3.0  
+Patches: v5.4.0  
 Patches: v2.8.0  
